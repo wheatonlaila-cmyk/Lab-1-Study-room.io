@@ -1,0 +1,4 @@
+# Lab-1-Study-room.io
+This lab outlines a digital transformation for a library study room reservation system, moving from an inefficient manual signup process to an automated "To-Be" system. The proposed solution addresses the issues of double booking and "ghost" reservations by implementing real time availability tracking and automated confirmation rules.
+
+By integrating structured data and information system roles, the system provides actionable analytics such as identifying that Room 1 has the highest no show rate to support better administrative decision making. Ultimately, the system aims to improve information quality and student access through strict authentication, usage limits, and real time status updates.
